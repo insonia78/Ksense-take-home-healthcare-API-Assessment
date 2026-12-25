@@ -1,0 +1,8 @@
+@baseUrl = http://127.0.0.1:3000
+
+### Health check
+GET {{baseUrl}}/health
+
+### Run the assessment
+# Warning: this submits to the assessment API and consumes a submission attempt.
+POST {{baseUrl}}/assessment/run
